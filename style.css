@@ -1,0 +1,70 @@
+ body {
+     margin: 0;
+     font-family: 'Noto Sans', sans-serif;
+     background: #fcfafa;
+ }
+
+ header {
+     display: flex;
+     align-items: center;
+     gap: 20px;
+     padding: 20px;
+     background: #0514b7;
+     color: rgb(246, 238, 238);
+ }
+
+ header img {
+     width: 100px;
+     border-radius: 10px;
+ }
+
+ .container {
+     padding: 20px;
+ }
+
+ .card {
+     background: rgb(240, 222, 222);
+     padding: 20px;
+     margin-bottom: 20px;
+     border-radius: 10px;
+     box-shadow: 0 2px 5px rgba(189, 8, 8, 0.1);
+ }
+
+ h2 {
+     margin-top: 0;
+ }
+
+ ul {
+     padding-left: 20px;
+ }
+
+ form input,
+ form textarea {
+     width: 100%;
+     padding: 10px;
+     margin: 10px 0;
+     border-radius: 5px;
+     border: 1px solid #ccc;
+ }
+
+ button {
+     padding: 10px 15px;
+     background: #333;
+     color: white;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+ }
+
+ footer {
+     text-align: center;
+     padding: 15px;
+     background: #333;
+     color: white;
+ }
+
+.container p {
+  font-family: "Rouge Script", cursive;
+  font-weight: 500;
+  font-style: normal;
+} ;
